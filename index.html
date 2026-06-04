@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Jasmine ❤️</title>
+
+<style>
+body {
+    margin: 0;
+    background: linear-gradient(135deg, #ffb6c1, #ff69b4);
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    background: rgba(255,255,255,0.9);
+    padding: 30px;
+    border-radius: 20px;
+    width: 80%;
+    max-width: 900px;
+    height: 80vh;
+    overflow-y: auto;
+    box-shadow: 0 0 25px rgba(0,0,0,0.2);
+    z-index: 2;
+}
+
+h1 {
+    text-align: center;
+    color: #ff1493;
+}
+
+p {
+    color: #333;
+    line-height: 1.8;
+    font-size: 18px;
+}
+
+.heart, .kiss {
+    position: fixed;
+    font-size: 30px;
+    animation: float 10s linear infinite;
+    z-index: 1;
+}
+
+@keyframes float {
+    from {
+        transform: translateY(100vh);
+        opacity: 1;
+    }
+    to {
+        transform: translateY(-120vh);
+        opacity: 0;
+    }
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+    <h1>❤️ For My Baby Jasmine ❤️</h1>
+
+    <p>
+    Jasmine, from the moment we met, something felt different. Out of all the people I could have crossed paths with, somehow life brought me to you, and I will always be grateful for that. It is hard to put into words how much you mean to me because every time I try, it feels like words are never enough. Meeting you brought a happiness into my life that I did not know I was missing. Every conversation, every laugh, every little moment we share stays in my mind and makes my day better. You are not just someone I care about, you are my baby, my favorite person, and someone who means more to me than I can explain.
+
+    When I think about you, I think about your smile, your kindness, your personality, and all the little things that make you who you are. You have a way of making ordinary moments feel special. Even when we are doing nothing, it feels like everything because I am spending that time with you. You make me excited for tomorrow and grateful for today. There are so many people in the world, yet somehow you stand out from everyone else. You are unique, beautiful, caring, and absolutely irreplaceable in my eyes.
+
+    I want you to know that I appreciate every moment we spend together. Whether we are talking for hours or just sharing a few messages, those moments matter to me. They become memories that I keep close to my heart. You have made me smile on days when I did not feel like smiling and made me feel understood when I needed someone to listen. That means more than you know.
+
+    Jasmine, you are my baby and I want you to always remember that I care about you deeply. I want to support you when things are easy and when things are difficult. I want to celebrate your successes, encourage you when you doubt yourself, and remind you of how amazing you are when you forget. I want to be someone you can trust, someone you can laugh with, and someone who is always in your corner.
+
+    I promise to do my best to protect you, respect you, and care for you. Not by controlling your life or making your decisions, but by being there whenever you need me. I want to help you feel safe, valued, and loved. I want to remind you every day that you deserve happiness and that you deserve someone who genuinely cares about your feelings and your dreams.
+
+    Every day I learn more about you, I find another reason to appreciate you. Your heart, your strength, your way of looking at things, and even the little habits that make you laugh all make you special to me. You are someone who can turn a normal day into a great day without even trying. That is a gift not many people have.
+
+    If I could describe what you mean to me in one sentence, it would be this: you have become one of the brightest parts of my life. You bring comfort, happiness, excitement, and warmth into my world. No matter where life takes us, I will always be thankful that I got the chance to meet you. You are my baby, Jasmine, and I will always care about you, support you, and do my best to make you smile. Thank you for being you, thank you for being in my life, and thank you for all the memories we have made and all the memories that are still waiting for us in the future. ❤️
+    </p>
+</div>
+
+<script>
+function createFloatingItem(symbol) {
+    const item = document.createElement("div");
+    item.className = symbol === "❤️" ? "heart" : "kiss";
+    item.innerHTML = symbol;
+    item.style.left = Math.random() * 100 + "vw";
+    item.style.animationDuration = (Math.random() * 5 + 5) + "s";
+    item.style.fontSize = (Math.random() * 20 + 20) + "px";
+    document.body.appendChild(item);
+
+    setTimeout(() => {
+        item.remove();
+    }, 10000);
+}
+
+setInterval(() => createFloatingItem("❤️"), 300);
+setInterval(() => createFloatingItem("💋"), 500);
+</script>
+
+</body>
+</html>
